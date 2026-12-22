@@ -1,14 +1,1 @@
-
 #1 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#2 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#3 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#4 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#5 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#6 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#7 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#8 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#9 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#10 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#11 Leonardo Franco Solis Ulloa (lista 33) | a=8 b=19 c=27 niveles=6 postorden=Jorge pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#12 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
-#13 Andy Hower Mendieta Navarrete (lista 21) | a=24 b=24 c=14 niveles=4 postorden=Hugo pasos=4 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
